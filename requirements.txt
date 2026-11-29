@@ -1,0 +1,10 @@
+pandas
+numpy
+pyarrow
+requests
+tqdm
+scikit-learn
+lightgbm
+statsmodels
+matplotlib
+pytest
